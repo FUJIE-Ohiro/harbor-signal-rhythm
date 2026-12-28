@@ -1,0 +1,12 @@
+import * as pc from 'playcanvas';
+import {readFileSync} from 'node:fs';
+import assert from 'node:assert/strict';
+import {Game,view} from '../src/game.js';
+const level=JSON.parse(readFileSync(new URL('../public/level.json',import.meta.url),'utf8'));
+const cases=JSON.parse(readFileSync(new URL('./cases.json',import.meta.url),'utf8'));
+assert.equal(pc.version,'2.8.0');
+assert.equal(level.notes.length,24);
+assert.equal(cases.length,9);
+assert.equal(view(new Game(level)).phase,'ready');
+console.log('PASS 起始场景契约：PlayCanvas 2.8.0 / 24 拍 / 9 组向量 / ready');
+console.log('此项仅检查脚手架。完成后用 npm run assess 验收玩法。');

@@ -1,0 +1,83 @@
+starter : npm ci
+
+added 3 packages in 8s
+
+> signal-harbor-starter@1.0.0 test
+> node test/smoke.js
+
+PASS 起始场景契约：PlayCanvas 2.8.0 / 24 拍 / 9 组向量 / ready
+此项仅检查脚手架。完成后用 npm run assess 验收玩法。
+
+> signal-harbor-starter@1.0.0 assess
+> node test/run.js
+
+E v24.13.0 PlayCanvas 2.8.0 24 拍
+FAIL T1 Δ=-91 grade
+预期 "漏"
+实际 "异常 TODO 实现 grade"
+EXPECTED incomplete starter
+starter npm start http://127.0.0.1:11214/
+GET / 200 1994
+GET /engine.js 200 2207308
+GET /main.js 200 1673
+GET /level.json 200 1278
+GET /style.css 200 3752
+Chrome/158.0.8127.108 starter WebGL2 / SwiftShader
+initial ready 2.8.0 visible
+input preview up R 1273 ms
+PASS exceptions=0
+reference : npm ci
+
+added 3 packages in 8s
+
+> signal-harbor-reference@1.0.0 test
+> node test/run.js
+
+E v24.13.0 PlayCanvas 2.8.0 24 拍
+T1 Δ=-91 L/R 漏 0
+T1 Δ=-90 L/R 近 60
+T1 Δ=-46 L/R 近 60
+T1 Δ=-45 L/R 准 100
+T1 Δ=0 L/R 准 100
+T1 Δ=45 L/R 准 100
+T1 Δ=46 L/R 近 60
+T1 Δ=90 L/R 近 60
+T1 Δ=91 L/R 漏 0
+T1 长按、重复、漏按、错侧、杂键 OK
+T2 24 win 2400 漏 0
+T2 18 win 1080 漏 6
+T2 17 lose 1700 漏 7
+T2 0 lose 0 漏 24
+T2 失焦冻结、恢复小数偏移、分侧脉冲 OK
+T3 重开、相同输入、表现快照与判定序列 OK
+PASS 70 assertions
+reference npm start http://127.0.0.1:14069/
+GET / 200 1994
+GET /engine.js 200 2207308
+GET /main.js 200 4588
+GET /level.json 200 1278
+GET /style.css 200 3752
+本机临时结果 .qa\repeat-oybigw
+Chrome/158.0.8127.108 repeat WebGL2 / SwiftShader
+initial ready 2.8.0 visible
+T3 1 win 2040 { '准': 18, '近': 4, '漏': 2 } best 15
+T3 2 win 2040 { '准': 18, '近': 4, '漏': 2 } best 15
+T3 ms 0 HTML true PNG true
+T3 ms 1750 HTML true PNG true
+T3 ms 2910 HTML true PNG true
+T3 ms 5110 HTML true PNG true
+T3 ms 17250 HTML true PNG true
+PASS exceptions=0
+本机临时结果 .qa\live-r2bvip
+Chrome/158.0.8127.108 live WebGL2 / SwiftShader
+initial ready 2.8.0 visible
+WebAudio L running 48000 Hz peak 0.1435
+WebAudio R running 48000 Hz peak 0.1425
+live win 24 2400 { '准': 24, '近': 0, '漏': 0 } best 24
+delta ms 2,-2,-2,9,10,10,8,12,8,-2,2,-7,-3,-6,0,8,-3,3,2,-1,-3,4,1,5
+live restart play 0 0
+tab hidden frozen 548 548 returned pause
+resume 974 elapsed 426
+live no input lose 0 { '准': 0, '近': 0, '漏': 24 }
+PASS exceptions=0
+CLEAN PASS

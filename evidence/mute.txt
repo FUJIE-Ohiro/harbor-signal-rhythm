@@ -1,0 +1,5 @@
+Chrome/158.0.8127.108 mute WebGL2 / SwiftShader
+initial ready 2.8.0 visible
+click start/pause/resume OK; mute + R; hit 1 peak 0
+unmute; hit 2 peak 0.1425
+PASS exceptions=0
